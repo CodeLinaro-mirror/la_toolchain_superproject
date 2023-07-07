@@ -1,0 +1,84 @@
+[submodule "toolchain/benchmark"]
+	branch = master
+	path = benchmark
+	url = ../benchmark
+[submodule "toolchain/binutils"]
+	branch = master
+	path = binutils
+	url = ../binutils
+[submodule "toolchain/build"]
+	branch = master
+	path = build
+	url = ../build
+[submodule "toolchain/ccache"]
+	branch = master
+	path = ccache
+	url = ../ccache
+[submodule "toolchain/clang"]
+	branch = master
+	path = clang
+	url = ../clang
+[submodule "toolchain/cloog"]
+	branch = master
+	path = cloog
+	url = ../cloog
+[submodule "toolchain/compiler-rt"]
+	branch = master
+	path = compiler-rt
+	url = ../compiler-rt
+[submodule "toolchain/expat"]
+	branch = master
+	path = expat
+	url = ../expat
+[submodule "toolchain/gcc"]
+	branch = master
+	path = gcc
+	url = ../gcc
+[submodule "toolchain/gdb"]
+	branch = master
+	path = gdb
+	url = ../gdb
+[submodule "toolchain/gmp"]
+	branch = master
+	path = gmp
+	url = ../gmp
+[submodule "toolchain/gold"]
+	branch = master
+	path = gold
+	url = ../gold
+[submodule "toolchain/isl"]
+	branch = master
+	path = isl
+	url = ../isl
+[submodule "toolchain/llvm"]
+	branch = master
+	path = llvm
+	url = ../llvm
+[submodule "toolchain/mpc"]
+	branch = master
+	path = mpc
+	url = ../mpc
+[submodule "toolchain/mpfr"]
+	branch = master
+	path = mpfr
+	url = ../mpfr
+[submodule "toolchain/perl"]
+	branch = master
+	path = perl
+	url = ../perl
+[submodule "toolchain/ppl"]
+	branch = master
+	path = ppl
+	url = ../ppl
+[submodule "toolchain/python"]
+	branch = master
+	path = python
+	url = ../python
+[submodule "toolchain/sed"]
+	branch = master
+	path = sed
+	url = ../sed
+[submodule "toolchain/yasm"]
+	branch = master
+	path = yasm
+	url = ../yasm
